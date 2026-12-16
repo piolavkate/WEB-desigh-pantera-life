@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Услуги — Pantera Life</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/services.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="container">
+    <div class="header__bar">
+      <a class="logo" href="index.html" aria-label="Pantera Life — на главную">
+        <img src="images/logo.png" width="48" height="48" alt="">
+        Pantera Life
+      </a>
+      <nav class="nav" aria-label="Основное меню">
+        <a class="nav__link" href="services.html" aria-current="page">Услуги</a>
+        <a class="nav__link" href="#">О студии</a>
+        <a class="nav__link" href="#">Расписание</a>
+        <a class="nav__link" href="#">Контакты</a>
+        <a class="btn btn--primary" href="booking.html">Записаться</a>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main class="container main">
+
+  <section class="page-head" aria-labelledby="services-title">
+    <h1 id="services-title">Услуги</h1>
+    <p class="lead">Выберите направление и найдите подходящую программу для вашей задачи</p>
+    <div class="chips" role="group" aria-label="Фильтр услуг">
+      <button class="chip" type="button" data-filter="all" aria-pressed="true">Все услуги</button>
+      <button class="chip" type="button" data-filter="body" aria-pressed="false">Для тела</button>
+      <button class="chip chip--teal" type="button" data-filter="face" aria-pressed="false">Для лица</button>
+    </div>
+  </section>
+
+  <section class="services" aria-label="Список услуг">
+    <article class="service is-pink" data-cat="body">
+      <div class="service__body">
+        <div class="service__text">
+          <h2>Фитнес-зал</h2>
+          <p>Круговая тренировка · Абонементы на 3, 6 и 12 месяцев</p>
+        </div>
+        <a class="link" href="#">Подробнее →</a>
+      </div>
+      <div class="service__media"><img src="images/fitness.png" alt="Тренировка в фитнес-зале"></div>
+    </article>
+
+    <article class="service is-pink" data-cat="body">
+      <div class="service__body">
+        <div class="service__text">
+          <h2>Аппаратная коррекция</h2>
+          <p>Современные аппараты для коррекции фигуры</p>
+        </div>
+        <a class="link" href="#">Подробнее →</a>
+      </div>
+      <div class="service__media"><img src="images/hardware.png" alt="Аппаратная коррекция фигуры"></div>
+    </article>
+
+    <article class="service is-pink" data-cat="body">
+      <div class="service__body">
+        <div class="service__text">
+          <h2>Групповые тренировки</h2>
+          <p>Эффективные тренировки в группе для вашего тела</p>
+        </div>
+        <a class="link" href="#">Подробнее →</a>
+      </div>
+      <div class="service__media"><img src="images/group.png" alt="Групповая тренировка"></div>
+    </article>
+
+    <article class="service is-teal" data-cat="body">
+      <div class="service__body">
+        <div class="service__text">
+          <h2>Лазерные процедуры</h2>
+          <p>Лазерная эпиляция: избавление от нежелательных волос</p>
+        </div>
+        <a class="link" href="#">Подробнее →</a>
+      </div>
+      <div class="service__media"><img src="images/laser.png" alt="Лазерная эпиляция"></div>
+    </article>
+
+    <article class="service is-teal" data-cat="face">
+      <div class="service__body">
+        <div class="service__text">
+          <h2>Процедуры для лица</h2>
+          <p>RF-лифтинг, сфера-лифтинг и ручной массаж лица</p>
+        </div>
+        <a class="link" href="#">Подробнее →</a>
+      </div>
+      <div class="service__media"><img src="images/face.png" alt="Процедура для лица"></div>
+    </article>
+  </section>
+
+  <section class="cta" aria-labelledby="help-title">
+    <h2 id="help-title">Нужна помощь?</h2>
+    <p>Наши специалисты помогут выбрать услугу</p>
+    <div class="cta__actions">
+      <a class="btn btn--white" href="booking.html">Онлайн-запись</a>
+      <a class="btn btn--white" href="tel:+79675008611">Позвонить</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <a class="logo" href="index.html">Pantera Life</a>
+        <p>Студия красивой фигуры</p>
+        <div class="footer__social">
+          <a href="#" aria-label="Telegram">Tg</a>
+          <a href="#" aria-label="ВКонтакте">VK</a>
+          <a href="#" aria-label="МАКС">М</a>
+        </div>
+      </div>
+      <div class="footer__col">
+        <h2>Адреса</h2>
+        <ul>
+          <li>ул. Астраханская, д. 103</li>
+          <li>ул. Тархова, д. 31а</li>
+        </ul>
+      </div>
+      <nav class="footer__col" aria-label="Навигация в футере">
+        <h2>Навигация</h2>
+        <ul>
+          <li><a href="services.html">Услуги</a></li>
+          <li><a href="#">О студии</a></li>
+          <li><a href="#">Расписание</a></li>
+          <li><a href="#">Контакты</a></li>
+        </ul>
+      </nav>
+      <div class="footer__col">
+        <h2>Контакты</h2>
+        <p><a class="footer__phone" href="tel:+79675008611">+7 (967) 500-86-11</a></p>
+        <p>Ежедневно с 08:00 до 22:00</p>
+      </div>
+    </div>
+
+    <hr class="footer__line">
+
+    <div class="footer__docs">
+      <ul>
+        <li><a href="#">Политика обработки персональных данных</a></li>
+        <li><a href="#">Правила и техника безопасности на тренажёрах</a></li>
+        <li><a href="#">Пользовательское соглашение</a></li>
+      </ul>
+      <ul>
+        <li><a href="#">Публичная оферта</a></li>
+        <li><a href="#">Результаты СОУТ</a></li>
+        <li><a href="#">Партнёры Оператора к СОПД</a></li>
+      </ul>
+      <ul>
+        <li><a href="#">Раскрытие информации</a></li>
+        <li><a href="#">Оферта рекуррентных платежей</a></li>
+        <li><a href="#">[Архив] Политика обработки ПД</a></li>
+      </ul>
+    </div>
+
+    <hr class="footer__line">
+
+    <div class="footer__legal">
+      <strong>Сеть фитнес клубов Pantera Life, 2026 г. ООО «Фитнурс»</strong>
+      <p>Все размещённые на сайте сведения носят информационный характер и ни при каких условиях не являются офертой по смыслу ст. 435 ГК РФ и не являются публичной офертой по смыслу ст. 437 ГК РФ, если иное прямо не указано.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/filter.js"></script>
+</body>
+</html>

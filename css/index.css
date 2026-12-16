@@ -1,0 +1,66 @@
+.main { padding-top: 32px; }
+.main > section + section { margin-top: 64px; }
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 384px), 1fr));
+  gap: 24px 20px;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 400px), 1fr)); 
+  gap: 32px;
+  align-items: center;
+  padding: 48px;
+  border-radius: var(--r-xl);
+}
+.hero__text { display: grid; gap: 16px; justify-items: start; }
+.hero__text h1 { font-size: 64px; line-height: 72px; }
+.hero__brand { color: var(--pink); font-size: 24px; line-height: 32px; font-weight: 500; letter-spacing: 0.04em; }
+.hero__actions { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 16px; }
+.hero__media img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--r-l); }
+
+.feature {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  gap: 24px;
+  padding: 32px;
+  border-radius: var(--r-l);
+  color: var(--ink);
+  font-weight: 600;
+  font-size: 16px;
+}
+.feature svg { width: 48px; height: 48px; stroke: var(--text); fill: none; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+
+.why { display: grid; gap: 16px; justify-items: center; text-align: center; padding: 32px; border-radius: var(--r-l); color: var(--ink); font-weight: 600; }
+.why__icon { display: grid; place-items: center; width: 96px; height: 96px; border-radius: 50%; background: #FDE2EE; }
+.why__icon svg { width: 48px; height: 48px; stroke: var(--text); fill: none; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+
+.section-head { display: grid; gap: 16px; margin-bottom: 24px; }
+
+.card {
+  display: grid;
+  grid-template-rows: auto 1fr auto;   
+  gap: 16px;
+  padding: 16px;
+  border-radius: var(--r-l);
+}
+.card__media img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: var(--r-m); }
+.card__text { display: grid; gap: 8px; align-content: start; padding-inline: 8px; }
+.card .link { margin: 0 0 8px 8px; }
+
+.cta__grid { display: grid; gap: 16px; }
+.cta { display: grid; }
+
+.footer__top {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr));
+  gap: 48px 24px;
+}
+.footer__docs {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+  gap: 24px;
+}
